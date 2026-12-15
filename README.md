@@ -1,5 +1,7 @@
 # Cloudflare Tunnel Panel 修复版
 
+[English](README.en.md)
+
 ## 出处
 
 本目录代码基于开源项目 [eooce/Cloudflare-Tunnel-Panel](https://github.com/eooce/Cloudflare-Tunnel-Panel) 修改而来，不是上游官方版本。
@@ -95,4 +97,5 @@ CREATE TABLE IF NOT EXISTS state (k TEXT PRIMARY KEY, v TEXT NOT NULL);
 - `_worker.js`：修复版单文件 Worker（后端 API + 内嵌中文管理页面）
 - `wrangler.toml.example`：Wrangler 部署配置示例，复制为 `wrangler.toml` 后填入自己的 D1 数据库 ID
 - `LICENSE`：GPL-3.0 许可证全文（沿用上游）
-- `README.md`：本说明
+- `README.md`：中文说明（本文件）
+- `README.en.md`：英文说明
