@@ -2,6 +2,10 @@
 
 [中文](README.md)
 
+## Screenshot
+
+![Panel dashboard example](images/example.jpg)
+
 ## Origin
 
 This code is a modified version of the open-source project [eooce/Cloudflare-Tunnel-Panel](https://github.com/eooce/Cloudflare-Tunnel-Panel). It is not an official upstream release.
