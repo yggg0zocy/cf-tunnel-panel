@@ -2,6 +2,10 @@
 
 [English](README.en.md)
 
+## 示例截图
+
+![面板仪表板示例](images/example.jpg)
+
 ## 出处
 
 本目录代码基于开源项目 [eooce/Cloudflare-Tunnel-Panel](https://github.com/eooce/Cloudflare-Tunnel-Panel) 修改而来，不是上游官方版本。
